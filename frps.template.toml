@@ -1,0 +1,11 @@
+bindPort = 7000
+
+auth.method = "token"
+auth.token = "${FRP_TOKEN}"
+
+webServer.addr = "0.0.0.0"
+webServer.port = 7500
+webServer.user = "${DASHBOARD_USER}"
+webServer.password = "${DASHBOARD_PWD}"
+
+vhostHTTPPort = 8080
